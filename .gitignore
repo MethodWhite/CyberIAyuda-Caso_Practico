@@ -1,0 +1,51 @@
+# Modelos (muy pesados, ~1GB+)
+abliterated-model/
+cyber-model/
+cyber-model-merged/
+*.gguf
+*.safetensors
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+cyberia_env/
+venv/
+.venv/
+
+# Temp
+/tmp/
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Presentaciones y docs internos
+*.pptx
+*.pptx.inspect.ndjson
+pptx_work/
+COMANDOS_REFERENCE.md
+GUION_PRESENTACION.md
+Plantilla_CyberIAyuda*
+Sin título*
+
+# Tokens y secrets
+.env
+*.env
+*.key
+*.pem
